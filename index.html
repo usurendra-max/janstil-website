@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JANSTIL - Connect Your World</title>
+<meta name="description" content="JANSTIL is a social platform to connect, share and inspire.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111a30;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #69a7ff;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 8vw, 72px);
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #69a7ff;
+}
+
+.hero p {
+  color: #c5cee0;
+  font-size: 18px;
+  max-width: 550px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 32px;
+  background: #2878f0;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.features {
+  padding: 55px 8%;
+  text-align: center;
+  background: #111a30;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.feature {
+  background: #1b2945;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.feature h3 {
+  color: #69a7ff;
+  margin-bottom: 10px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #aab6ca;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px 5%;
+  }
+  nav a {
+    margin-left: 8px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JANSTIL</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Connect. <span>Share.</span><br>Inspire.</h1>
+  <p>
+    Welcome to JANSTIL — a place to connect with people,
+    share your world and discover new experiences.
+  </p>
+  <a href="#features" class="btn">Explore JANSTIL</a>
+</section>
+
+<section class="features" id="features">
+  <h2>Discover JANSTIL</h2>
+
+  <div class="feature-list">
+    <div class="feature">
+      <h3>Profiles</h3>
+      <p>Create your personal profile.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Photo & Video</h3>
+      <p>Share your special moments.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Stories & Reels</h3>
+      <p>Express yourself creatively.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Messaging</h3>
+      <p>Stay connected with friends.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 JANSTIL. All rights reserved.</p>
+  <p>Connect People. Share Your World.</p>
+</footer>
+
+</body>
+</html>
